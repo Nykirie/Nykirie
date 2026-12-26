@@ -1,24 +1,26 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nykirie/Nykirie/main/banner-dark.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/banner-light.svg" alt="Hi, I'm Stela Nikolaeva. Java backend engineer.">
-  </picture>
+  <img width="100%" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/banner-dark.svg" alt="Hi, I'm Stela Nikolaeva. Java backend engineer.">
 </p>
 
 ### <img src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/icon-heart.svg" width="20" height="20" alt=""> About me
 
 I love creating things. I always have a new idea in mind, and I enjoy learning whatever it takes to turn it into a real project.
 
-I've spent five years building Spring Boot microservices for enterprise systems, most recently at **Dell Technologies**. I'm based in Varna, Bulgaria, and open to **hybrid backend roles**.
+I've spent five years building Spring Boot microservices for enterprise systems, most recently at **Dell Technologies**.
 
-[LinkedIn](https://www.linkedin.com/in/stela-nikolaeva/) · [Email](mailto:stela.nikolaeva13@gmail.com)
+<p>
+  <img src="https://img.shields.io/badge/Varna%2C_Bulgaria-2B272C?style=for-the-badge" alt="Varna, Bulgaria">
+  <img src="https://img.shields.io/badge/Open_to_hybrid_roles-2B272C?style=for-the-badge" alt="Open to hybrid roles">
+  <a href="https://www.linkedin.com/in/stela-nikolaeva/"><img src="https://img.shields.io/badge/LinkedIn-E8B48C?style=for-the-badge" alt="LinkedIn" title="LinkedIn"></a>
+  <a href="mailto:stela.nikolaeva13@gmail.com"><img src="https://img.shields.io/badge/Email-E8B48C?style=for-the-badge" alt="Email" title="Email"></a>
+</p>
 
 ### <img src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/icon-folder.svg" width="20" height="20" alt=""> Projects
 
 <p align="center">
-  <a href="https://github.com/Nykirie/verdandi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-verdandi-dark.svg"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-verdandi-light.svg" alt="Verdandi: appointment booking app. Java, Spring Boot, PostgreSQL."></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-life-dashboard-dark.svg"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-life-dashboard-light.svg" alt="Life Dashboard: planner for the day, week and month. Java, Spring Boot, React."></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-smartlead-dark.svg"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-smartlead-light.svg" alt="SmartLead: finds real leads with an LLM. Java, Spring Boot."></picture>
+  <a href="https://github.com/Nykirie/verdandi"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-verdandi-dark.svg" alt="Verdandi: appointment booking app. Java, Spring Boot, PostgreSQL."></a>
+  <img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-life-dashboard-dark.svg" alt="Life Dashboard: planner for the day, week and month. Java, Spring Boot, React.">
+  <img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-smartlead-dark.svg" alt="SmartLead: finds real leads with an LLM. Java, Spring Boot.">
 </p>
 
 ### <img src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/icon-code.svg" width="20" height="20" alt=""> Tools I use
