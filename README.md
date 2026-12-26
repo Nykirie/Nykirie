@@ -2,18 +2,17 @@
   <img width="100%" src="https://cdn.jsdelivr.net/gh/Nykirie/Nykirie@main/banner-dark.svg" alt="Hi, I'm Stela Nikolaeva. Java backend engineer.">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to_hybrid_roles-2B272C?style=for-the-badge" alt="Open to hybrid roles" title="Based in Varna, Bulgaria">
+  <a href="https://www.linkedin.com/in/stela-nikolaeva/"><img src="https://img.shields.io/badge/LinkedIn-E8B48C?style=for-the-badge" alt="LinkedIn" title="linkedin.com/in/stela-nikolaeva"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=stela.nikolaeva13@gmail.com"><img src="https://img.shields.io/badge/Email-E8B48C?style=for-the-badge" alt="Email" title="stela.nikolaeva13@gmail.com"></a>
+</p>
+
 ### <img src="https://cdn.jsdelivr.net/gh/Nykirie/Nykirie@main/icon-heart.svg" width="20" height="20" alt=""> About me
 
 I love creating things. I always have a new idea in mind, and I enjoy learning whatever it takes to turn it into a real project.
 
 I've spent five years building Spring Boot microservices for enterprise systems, most recently at **Dell Technologies**.
-
-<p>
-  <img src="https://img.shields.io/badge/Varna%2C_Bulgaria-2B272C?style=for-the-badge" alt="Varna, Bulgaria">
-  <img src="https://img.shields.io/badge/Open_to_hybrid_roles-2B272C?style=for-the-badge" alt="Open to hybrid roles">
-  <a href="https://www.linkedin.com/in/stela-nikolaeva/"><img src="https://img.shields.io/badge/LinkedIn-E8B48C?style=for-the-badge" alt="LinkedIn" title="LinkedIn"></a>
-  <a href="mailto:stela.nikolaeva13@gmail.com"><img src="https://img.shields.io/badge/Email-E8B48C?style=for-the-badge" alt="Email" title="Email"></a>
-</p>
 
 ### <img src="https://cdn.jsdelivr.net/gh/Nykirie/Nykirie@main/icon-folder.svg" width="20" height="20" alt=""> Projects
 
