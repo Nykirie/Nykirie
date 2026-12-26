@@ -24,8 +24,15 @@ I've spent five years building Spring Boot microservices for enterprise systems,
 ### <img src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/icon-code.svg" width="20" height="20" alt=""> Tools I use
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,mongodb,redis,rabbitmq,docker,kubernetes,git,github,idea&theme=dark">
-    <img src="https://skillicons.dev/icons?i=java,spring,postgres,mongodb,redis,rabbitmq,docker,kubernetes,git,github,idea&theme=light" width="520" alt="Java, Spring, PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, Git, GitHub, IntelliJ IDEA">
-  </picture>
+  <img src="https://skillicons.dev/icons?i=java" width="44" alt="Java" title="Java">
+  <img src="https://skillicons.dev/icons?i=spring" width="44" alt="Spring Boot" title="Spring Boot">
+  <img src="https://skillicons.dev/icons?i=postgres" width="44" alt="PostgreSQL" title="PostgreSQL">
+  <img src="https://skillicons.dev/icons?i=mongodb" width="44" alt="MongoDB" title="MongoDB">
+  <img src="https://skillicons.dev/icons?i=redis" width="44" alt="Redis" title="Redis">
+  <img src="https://skillicons.dev/icons?i=rabbitmq" width="44" alt="RabbitMQ" title="RabbitMQ">
+  <img src="https://skillicons.dev/icons?i=docker" width="44" alt="Docker" title="Docker">
+  <img src="https://skillicons.dev/icons?i=kubernetes" width="44" alt="Kubernetes" title="Kubernetes">
+  <img src="https://skillicons.dev/icons?i=git" width="44" alt="Git" title="Git">
+  <img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub" title="GitHub">
+  <img src="https://skillicons.dev/icons?i=idea" width="44" alt="IntelliJ IDEA" title="IntelliJ IDEA">
 </p>
