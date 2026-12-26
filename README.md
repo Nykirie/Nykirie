@@ -1,8 +1,8 @@
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/banner-dark.svg" alt="Hi, I'm Stela Nikolaeva. Java backend engineer.">
+  <img width="100%" src="https://cdn.jsdelivr.net/gh/Nykirie/Nykirie@main/banner-dark.svg" alt="Hi, I'm Stela Nikolaeva. Java backend engineer.">
 </p>
 
-### <img src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/icon-heart.svg" width="20" height="20" alt=""> About me
+### <img src="https://cdn.jsdelivr.net/gh/Nykirie/Nykirie@main/icon-heart.svg" width="20" height="20" alt=""> About me
 
 I love creating things. I always have a new idea in mind, and I enjoy learning whatever it takes to turn it into a real project.
 
@@ -15,15 +15,15 @@ I've spent five years building Spring Boot microservices for enterprise systems,
   <a href="mailto:stela.nikolaeva13@gmail.com"><img src="https://img.shields.io/badge/Email-E8B48C?style=for-the-badge" alt="Email" title="Email"></a>
 </p>
 
-### <img src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/icon-folder.svg" width="20" height="20" alt=""> Projects
+### <img src="https://cdn.jsdelivr.net/gh/Nykirie/Nykirie@main/icon-folder.svg" width="20" height="20" alt=""> Projects
 
 <p align="center">
-  <a href="https://github.com/Nykirie/verdandi"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-verdandi-dark.svg" alt="Verdandi: appointment booking app. Java, Spring Boot, PostgreSQL."></a>
-   <a href="https://github.com/Nykirie/life-dashboard"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-life-dashboard-dark.svg" alt="Life Dashboard: tasks, habits, goals and money in one place. Java, Spring Boot, React."></a>
-  <img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-smartlead-dark.svg" alt="SmartLead: finds real leads with an LLM. Java, Spring Boot.">
+  <a href="https://github.com/Nykirie/verdandi"><img width="270" src="https://cdn.jsdelivr.net/gh/Nykirie/Nykirie@main/card-verdandi-dark.svg" alt="Verdandi: appointment booking app. Java, Spring Boot, PostgreSQL."></a>
+  <a href="https://github.com/Nykirie/life-dashboard"><img width="270" src="https://cdn.jsdelivr.net/gh/Nykirie/Nykirie@main/card-life-dashboard-dark.svg" alt="Life Dashboard: tasks, habits, goals and money in one place. Java, TypeScript, vibe coded with Claude."></a>
+  <img width="270" src="https://cdn.jsdelivr.net/gh/Nykirie/Nykirie@main/card-smartlead-dark.svg" alt="SmartLead: finds real leads with an LLM. Java, Spring Boot.">
 </p>
 
-### <img src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/icon-code.svg" width="20" height="20" alt=""> Tools I use
+### <img src="https://cdn.jsdelivr.net/gh/Nykirie/Nykirie@main/icon-code.svg" width="20" height="20" alt=""> Tools I use
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java" width="44" alt="Java" title="Java">
