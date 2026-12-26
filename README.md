@@ -1,46 +1,31 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-    <img width="100%" src="header-light.svg" alt="Stela Nikolaeva. Java backend engineer.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nykirie/Nykirie/main/banner-dark.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/banner-light.svg" alt="Hi, I'm Stela Nikolaeva. Java backend engineer.">
   </picture>
 </p>
 
-<!-- Представяне: сменяй текста между <p> и </p>. <b>...</b> прави думите удебелени. -->
+### <img src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/icon-heart.svg" width="20" height="20" alt=""> About me
+
+I love creating things. I always have a new idea in mind, and I enjoy learning whatever it takes to turn it into a real project.
+
+I've spent five years building Spring Boot microservices for enterprise systems, most recently at **Dell Technologies**. I'm based in Varna, Bulgaria, and open to **hybrid backend roles**.
+
+[LinkedIn](https://www.linkedin.com/in/stela-nikolaeva/) · [Email](mailto:stela.nikolaeva13@gmail.com)
+
+### <img src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/icon-folder.svg" width="20" height="20" alt=""> Projects
+
 <p align="center">
-  Five years of building Spring Boot microservices for enterprise systems, most recently at <b>Dell Technologies</b>.<br>
-  Based in Varna, Bulgaria, and open to <b>hybrid backend roles</b>.
+  <a href="https://github.com/Nykirie/verdandi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-verdandi-dark.svg"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-verdandi-light.svg" alt="Verdandi: appointment booking app. Java, Spring Boot, PostgreSQL."></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-life-dashboard-dark.svg"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-life-dashboard-light.svg" alt="Life Dashboard: planner for the day, week and month. Java, Spring Boot, React."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-smartlead-dark.svg"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-smartlead-light.svg" alt="SmartLead: finds real leads with an LLM. Java, Spring Boot."></picture>
 </p>
 
+### <img src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/icon-code.svg" width="20" height="20" alt=""> Tools I use
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/stela-nikolaeva/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:stela.nikolaeva13@gmail.com">Email</a>
-</p>
-
-<br>
-
-<!-- Проекти: всяка колона е един блок от <td> до </td>. Сменяй заглавието, описанието и технологиите. -->
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://github.com/Nykirie/verdandi">Verdandi</a></h3>
-      <p>Appointment booking for independent specialists, with accounts, studio profiles and a service catalogue. In progress.</p>
-      <p><sub>Java · Spring Boot · PostgreSQL · Flyway</sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>Life Dashboard</h3>
-      <p>A personal planner for the day, week and month, with custom categories and a tasks API. In progress.</p>
-      <p><sub>Java · Spring Boot · PostgreSQL · React</sub></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>SmartLead</h3>
-      <p>REST API that uses an LLM to find the real sales leads among inbound messages.</p>
-      <p><sub>Java · Spring Boot · PostgreSQL · LLM</sub></p>
-    </td>
-  </tr>
-</table>
-
-<br>
-
-<!-- Икони: добави или махни име след "i=". Списък с имената: https://skillicons.dev -->
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mongodb,redis,rabbitmq,docker,kubernetes,git,github,idea" width="520" alt="Java, Spring, PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, Git, GitHub, IntelliJ IDEA">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,mongodb,redis,rabbitmq,docker,kubernetes,git,github,idea&theme=dark">
+    <img src="https://skillicons.dev/icons?i=java,spring,postgres,mongodb,redis,rabbitmq,docker,kubernetes,git,github,idea&theme=light" width="520" alt="Java, Spring, PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, Git, GitHub, IntelliJ IDEA">
+  </picture>
 </p>
