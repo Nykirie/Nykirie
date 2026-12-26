@@ -19,7 +19,7 @@ I've spent five years building Spring Boot microservices for enterprise systems,
 
 <p align="center">
   <a href="https://github.com/Nykirie/verdandi"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-verdandi-dark.svg" alt="Verdandi: appointment booking app. Java, Spring Boot, PostgreSQL."></a>
-  <img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-life-dashboard-dark.svg" alt="Life Dashboard: planner for the day, week and month. Java, Spring Boot, React.">
+   <a href="https://github.com/Nykirie/life-dashboard"><img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-life-dashboard-dark.svg" alt="Life Dashboard: tasks, habits, goals and money in one place. Java, Spring Boot, React."></a>
   <img width="270" src="https://raw.githubusercontent.com/Nykirie/Nykirie/main/card-smartlead-dark.svg" alt="SmartLead: finds real leads with an LLM. Java, Spring Boot.">
 </p>
 
